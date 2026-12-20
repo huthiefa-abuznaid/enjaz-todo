@@ -4,7 +4,7 @@
 
 Enjaz is a bilingual, browser-local planner. Organize work, study and personal tasks without an account. A new browser profile starts with an empty workspace.
 
-![Light dashboard showing task totals, completion rate and recent tasks](docs/screenshots/dashboard-light.png)
+![Dashboard](docs/screenshots/main.png)
 
 ## Features
 
